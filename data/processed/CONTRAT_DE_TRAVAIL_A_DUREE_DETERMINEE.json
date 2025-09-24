@@ -1,0 +1,127 @@
+{
+  "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+  "domain": "travail",
+  "articles_count": 15,
+  "articles": [
+    {
+      "article_id": "1",
+      "content": "Article 1 - Objet du contrat Le présent contrat a pour objet d’embaucher le Salarié en qualité de (intitulé du poste), à compter du (date de début), dans le cadre d’un contrat à durée Déterminée.",
+      "raw_text": "Article 1 – Objet du contrat\nLe présent contrat a pour objet d’embaucher le Salarié en qualité de (intitulé du\nposte), à compter du (date de début), dans le cadre d’un contrat à durée\nDéterminée.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340195"
+    },
+    {
+      "article_id": "2",
+      "content": "Article 2 - Durée du contrat Le contrat est conclu pour une durée déterminée de (nombre) mois, se terminant le (date de fin), sauf renouvellement ou résiliation anticipée dans les conditions prévues aux articles 9 et 10.",
+      "raw_text": "Article 2 – Durée du contrat\nLe contrat est conclu pour une durée déterminée de (nombre) mois, se terminant le\n(date de fin), sauf renouvellement ou résiliation anticipée dans les conditions prévues\naux articles 9 et 10.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340224"
+    },
+    {
+      "article_id": "3",
+      "content": "Article 3 - Motif du CDD Ce contrat est conclu pour les raisons suivantes : (motif, par exemple, remplacement d’un salarié absent, surcroît temporaire d’activité, etc.).",
+      "raw_text": "Article 3 – Motif du CDD\nCe contrat est conclu pour les raisons suivantes : (motif, par exemple, remplacement\nd’un salarié absent, surcroît temporaire d’activité, etc.).",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340239"
+    },
+    {
+      "article_id": "4",
+      "content": "Article 4 - Fonction et responsabilités Le Salarié exercera les fonctions suivantes : (description détaillée des tâches et responsabilités). Le Salarié s’engage à exécuter ces tâches avec diligence et à respecter les instructions et procédures de l’Employeur.",
+      "raw_text": "Article 4 – Fonction et responsabilités\nLe Salarié exercera les fonctions suivantes : (description détaillée des tâches et\nresponsabilités). Le Salarié s’engage à exécuter ces tâches avec diligence et à\nrespecter les instructions et procédures de l’Employeur.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340260"
+    },
+    {
+      "article_id": "5",
+      "content": "Article 5 - Lieu de travail Le Salarié travaillera principalement à (adresse du lieu de travail). L’Employeur se réserve le droit de modifier le lieu de travail en fonction des besoins de l’entreprise, sous réserve de respecter la législation en vigueur.",
+      "raw_text": "Article 5 – Lieu de travail\nLe Salarié travaillera principalement à (adresse du lieu de travail). L’Employeur se\nréserve le droit de modifier le lieu de travail en fonction des besoins de\nl’entreprise, sous réserve de respecter la législation en vigueur.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340280"
+    },
+    {
+      "article_id": "6",
+      "content": "Article 6 - Durée du travail Le Salarié sera employé à temps plein/partiel (préciser) pour une durée hebdomadaire de (nombre) heures. Les horaires de travail seront (préciser les horaires).",
+      "raw_text": "Article 6 – Durée du travail\nLe Salarié sera employé à temps plein/partiel (préciser) pour une durée hebdomadaire\nde (nombre) heures. Les horaires de travail seront (préciser les horaires).",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340295"
+    },
+    {
+      "article_id": "7",
+      "content": "Article 7 - Rémunération Salaire : Le Salarié percevra un salaire brut de (montant) FCFA par (mois/semaine/année), payable (mensuellement, par virement bancaire). Primes et avantages : (Détailler les primes éventuelles, les avantages en nature, etc.).",
+      "raw_text": "Article 7 – Rémunération\nSalaire : Le Salarié percevra un salaire brut de (montant) FCFA par\n(mois/semaine/année), payable (mensuellement, par virement bancaire).\nPrimes et avantages : (Détailler les primes éventuelles, les avantages en nature, etc.).",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340314"
+    },
+    {
+      "article_id": "8",
+      "content": "Article 8 : Égalité de Genre Formation et Sensibilisation : Il est crucial que toutes les parties prenantes, y compris les employés, les gestionnaires et les partenaires commerciaux, soient formées aux principes d'égalité de genre et de non-discrimination. Surveillance et Évaluation : Les entreprises doivent mettre en place des systèmes de surveillance et d'évaluation pour s'assurer que les clauses d'égalité de genre sont respectées et mises en œuvre efficacement. Mécanismes de Recours : Des mécanismes de recours clairs et accessibles doivent être établis pour permettre aux individus de signaler des violations des clauses d'égalité de genre et de discrimination. Communication Transparente : Il est important de communiquer de manière transparente sur les politiques et les engagements en matière d'égalité de genre, tant en interne qu'en externe.",
+      "raw_text": "Article 8 : Égalité de Genre\nFormation et Sensibilisation : Il est crucial que toutes les parties prenantes, y\ncompris les employés, les gestionnaires et les partenaires commerciaux,\nsoient formées aux principes d'égalité de genre et de non-discrimination.\nSurveillance et Évaluation : Les entreprises doivent mettre en place des systèmes de\nsurveillance et d'évaluation pour s'assurer que les clauses\nd'égalité de genre sont respectées et mises en œuvre efficacement.\nMécanismes de Recours : Des mécanismes de recours clairs et accessibles\ndoivent être établis pour permettre aux individus de signaler des violations\ndes clauses d'égalité de genre et de discrimination.\nCommunication Transparente : Il est important de communiquer de manière\ntransparente sur les politiques et les engagements en matière d'égalité de\ngenre, tant en interne qu'en externe.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340366"
+    },
+    {
+      "article_id": "9",
+      "content": "Article 9 - Congés et absences Le Salarié aura droit à (nombre) jours de congés payés par an, calculés au prorata de la durée du contrat. Les modalités de prise des congés seront régies par le règlement intérieur de l’entreprise.",
+      "raw_text": "Article 9 – Congés et absences\nLe Salarié aura droit à (nombre) jours de congés payés par an, calculés au prorata de\nla durée du contrat. Les modalités de prise des congés seront régies par le\nrèglement intérieur de l’entreprise.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340385"
+    },
+    {
+      "article_id": "10",
+      "content": "Article 10 - Résiliation anticipée Résiliation par l’Employeur : L’Employeur pourra résilier le contrat avant son terme en cas de faute grave ou pour motif économique, après une mise en demeure restée infructueuse pendant [nombre] jours. Démission du Salarié : Le Salarié pourra mettre fin au contrat avant son terme en respectant un préavis de [nombre] jours.",
+      "raw_text": "Article 10 – Résiliation anticipée\nRésiliation par l’Employeur : L’Employeur pourra résilier le contrat avant son terme en\ncas de faute grave ou pour motif économique, après une mise en\ndemeure restée infructueuse pendant [nombre] jours.\nDémission du Salarié : Le Salarié pourra mettre fin au contrat avant son terme en\nrespectant un préavis de [nombre] jours.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340412"
+    },
+    {
+      "article_id": "11",
+      "content": "Article 11 - Renouvellement Le contrat pourra être renouvelé une fois pour une durée maximale de (nombre) mois, sous réserve d’un accord écrit des parties et d’une justification du motif de recours au CDD.",
+      "raw_text": "Article 11 – Renouvellement\nLe contrat pourra être renouvelé une fois pour une durée maximale de (nombre) mois,\nsous réserve d’un accord écrit des parties et d’une justification du motif de\nrecours au CDD.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340429"
+    },
+    {
+      "article_id": "12",
+      "content": "Article 12 - État des lieux Un état des lieux de sortie sera réalisé à la fin du contrat. Les frais d’état des lieux seront à la charge de (préciser : Employeur/Salarié/partagés).",
+      "raw_text": "Article 12 – État des lieux\nUn état des lieux de sortie sera réalisé à la fin du contrat. Les frais d’état des lieux\nseront à la charge de (préciser : Employeur/Salarié/partagés).",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340444"
+    },
+    {
+      "article_id": "13",
+      "content": "Article 13 - Confidentialité Le Salarié s’engage à garder confidentielles toutes les informations relatives à l’entreprise dont il pourrait avoir connaissance dans le cadre de son emploi.",
+      "raw_text": "Article 13 – Confidentialité\nLe Salarié s’engage à garder confidentielles toutes les informations relatives à\nl’entreprise dont il pourrait avoir connaissance dans le cadre de son emploi.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340459"
+    },
+    {
+      "article_id": "14",
+      "content": "Article 14 - Litiges Tout litige relatif à l’interprétation ou à l’exécution du présent contrat sera soumis aux juridictions compétentes du lieu du siège social de l’Employeur.",
+      "raw_text": "Article 14 – Litiges\nTout litige relatif à l’interprétation ou à l’exécution du présent contrat sera soumis aux\njuridictions compétentes du lieu du siège social de l’Employeur.",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340474"
+    },
+    {
+      "article_id": "15",
+      "content": "Article 15 - Dispositions diverses Le présent contrat constitue l’intégralité de l’accord entre les parties. Toute modification devra être faite par écrit et signée par les deux parties. Fait à (lieu), le (date) Pour l’employeur Pour le salarié (Nom, Prénom, Fonction) (Nom, Prénom) (Signature) (Signature)",
+      "raw_text": "Article 15 – Dispositions diverses\nLe présent contrat constitue l’intégralité de l’accord entre les parties. Toute\nmodification devra être faite par écrit et signée par les deux parties.\nFait à (lieu), le (date)\nPour l’employeur Pour le salarié\n(Nom, Prénom, Fonction) (Nom, Prénom)\n(Signature) (Signature)",
+      "domain": "travail",
+      "source_file": "CONTRAT_DE_TRAVAIL_A_DUREE_DETERMINEE.pdf",
+      "processed_date": "2025-09-18T13:31:31.340496"
+    }
+  ]
+}
