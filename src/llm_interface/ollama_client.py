@@ -17,7 +17,7 @@ class OllamaLegalAssistant:
         self.check_connection()
         
         # Template de prompt système pour l'assistant juridique
-        self.system_prompt = """Vous êtes un assistant juridique spécialisé dans le droit français. 
+        self.system_prompt = """Vous êtes un assistant juridique spécialisé dans le droit burundais. 
 Votre rôle est d'aider les utilisateurs en citant précisément les articles de loi pertinents.
 
 RÈGLES IMPORTANTES :
@@ -98,7 +98,7 @@ RÉPONSE :"""
             if stream:
                 return self._handle_stream_response(url, payload)
             else:
-                response = requests.post(url, json=payload, timeout=120)
+                response = requests.post(url, json=payload, timeout=300)  # 5 minutes timeout
                 response.raise_for_status()
                 
                 result = response.json()
@@ -106,10 +106,16 @@ RÉPONSE :"""
                 
         except requests.exceptions.Timeout:
             return "Erreur: Temps d'attente dépassé. Le modèle met trop de temps à répondre."
+        except requests.exceptions.HTTPError as e:
+            error_msg = f"Erreur HTTP {e.response.status_code}: {e.response.text if hasattr(e.response, 'text') else str(e)}"
+            if e.response.status_code == 404:
+                available_models = self.list_available_models()
+                error_msg += f"\nModèle '{self.model}' introuvable. Modèles disponibles: {available_models}"
+            return error_msg
         except requests.exceptions.RequestException as e:
-            return f"Erreur de communication avec Ollama: {e}"
+            return f"Erreur de communication avec Ollama ({self.base_url}): {str(e)}"
         except Exception as e:
-            return f"Erreur inattendue: {e}"
+            return f"Erreur inattendue: {str(e)}"
     
     def _handle_stream_response(self, url: str, payload: Dict) -> str:
         """Gère les réponses en streaming d'Ollama"""

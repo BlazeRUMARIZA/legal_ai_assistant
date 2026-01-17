@@ -31,7 +31,7 @@ class LegalVectorDB:
         # Collection pour les articles juridiques
         self.collection = self.client.get_or_create_collection(
             name="legal_articles",
-            metadata={"description": "Articles de codes juridiques français"}
+            metadata={"description": "Articles de codes juridiques burundais"}
         )
     
     def create_embeddings(self, texts: List[str]) -> List[List[float]]:
@@ -197,7 +197,7 @@ class LegalVectorDB:
             self.client.delete_collection("legal_articles")
             self.collection = self.client.get_or_create_collection(
                 name="legal_articles",
-                metadata={"description": "Articles de codes juridiques français"}
+                metadata={"description": "Articles de codes juridiques burundais"}
             )
             print("✅ Collection supprimée et recréée")
         except Exception as e:
